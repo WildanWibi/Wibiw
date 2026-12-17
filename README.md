@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/social.png" alt="Wibiw - Dynamic Island untuk Windows" width="720">
+</p>
+
 # Wibiw
 
 Native Dynamic Island untuk Windows 10 & Windows 11 — ringan (~38 MB RAM), animasi spring halus mengikuti refresh rate monitor, dan dibuat dengan Rust tanpa WebView/Electron.

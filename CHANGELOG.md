@@ -1,5 +1,13 @@
 # Changelog
 
+## [v1.2.0](https://github.com/WildanWibi/Wibiw/releases/tag/v1.2.0)
+
+- Dashboard menggabungkan **System uptime** dan **Active today**. Durasi penggunaan aplikasi tetap tersedia lewat **Apps**.
+- Quick Answer menambahkan pilihan Vision atau OCR, jendela atau monitor aktif, serta mode Fast atau Careful.
+- Shortcut Quick Answer bisa diubah. Tekan ulang setelah jawaban muncul untuk memulai pemindaian baru.
+- Opsi **Always Enable Quick Answer** mengatur pengiriman otomatis saat pengguna memicu pemindaian.
+- Settings menambahkan pencarian, pratinjau, dan reset pengaturan tanpa menghapus API key.
+
 ## v1.0.0 (2026-12-17)
 
 - Rilis publik pertama **Wibiw** untuk Windows 64-bit.

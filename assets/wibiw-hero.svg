@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 520" width="1440" height="520" role="img" aria-labelledby="title desc">
+<title id="title">Wibiw 1.2.0 — Dynamic Island untuk Windows</title>
+<desc id="desc">Wibi menyapa dari notch di atas ilustrasi pemutar musik dengan sampul senja.</desc>
+<defs>
+ <linearGradient id="sky" x2="1" y2=".45"><stop stop-color="#f7fcff"/><stop offset=".43" stop-color="#e2f6ff"/><stop offset=".78" stop-color="#b8c8ff"/><stop offset="1" stop-color="#ecbcff"/></linearGradient>
+ <linearGradient id="ridge" x2=".25" y2="1"><stop stop-color="#a28af7"/><stop offset="1" stop-color="#3c54cc"/></linearGradient>
+ <linearGradient id="sea" x2="0" y2="1"><stop stop-color="#885ec6"/><stop offset=".55" stop-color="#ffad8d"/><stop offset="1" stop-color="#402f81"/></linearGradient>
+ <linearGradient id="card" x2=".2" y2="1"><stop stop-color="#080810"/><stop offset=".68" stop-color="#11101b"/><stop offset="1" stop-color="#342343"/></linearGradient>
+ <filter id="shadow" x="-30%" width="160%" y="-40%" height="220%"><feGaussianBlur stdDeviation="23"/></filter>
+ <clipPath id="round"><rect width="1440" height="520" rx="32"/></clipPath>
+ <clipPath id="cover"><rect width="94" height="94" rx="21"/></clipPath>
+ <g id="skip"><path d="M-17-10Q-17-15-13-12L0-2V-10Q0-15 4-12L18-2Q21 0 18 2L4 12Q0 15 0 10V2L-13 12Q-17 15-17 10Z"/></g>
+</defs>
+<g clip-path="url(#round)" font-family="Segoe UI,Arial,sans-serif" fill="#10142c">
+ <path fill="url(#sky)" d="M0 0h1440v520H0z"/>
+ <circle cx="1250" cy="155" r="375" fill="#fff" opacity=".16"/>
+ <path d="M365 543C815 484 930 30 1460 96V540Z" fill="#fff" opacity=".36"/>
+ <path d="M515 535C924 484 1108 178 1450 168V540Z" fill="#ab9cf1"/>
+ <path d="M573 525C1002 477 1091 259 1440 233V530Z" fill="url(#ridge)"/>
+ <path d="M766 525C1065 504 1234 366 1450 355V530Z" fill="#303599"/>
+ <path d="M600 0H840Q818 0 818 22V24Q818 52 788 52H652Q622 52 622 24V22Q622 0 600 0" fill="#090914"/>
+ <g fill="white"><ellipse cx="703" cy="30" rx="6" ry="9"/><ellipse cx="737" cy="30" rx="6" ry="9"/><path d="M720 19Q719 14 723 9" stroke="white" stroke-width="3"/><circle cx="723" cy="9" r="3.6"/></g>
+ <rect x="90" y="105" width="94" height="94" rx="25" fill="#111113"/>
+ <g transform="translate(70.44 85.44) scale(.065)"><g id="wibi" fill="#ffffff">
+    <g id="antennae">
+      <path id="antenna-left" data-pivot="955 742" d="M943 750 C936 706 919 687 888 675 C873 669 866 653 872 638 C879 620 899 615 914 625 C946 647 965 686 972 740 Z"/>
+      <path id="antenna-right" data-pivot="1093 742" d="M1105 750 C1112 706 1129 687 1160 675 C1175 669 1182 653 1176 638 C1169 620 1149 615 1134 625 C1102 647 1083 686 1076 740 Z"/>
+    </g>
+    <path id="body" d="M1024 704
+      C947 704 883 758 869 834
+      L802.5 1203.5 C798 1228 763 1228 758.5 1203.5
+      L682.5 788.5 C672 732 618 695 562 705.6
+      C506 716 469 770 479.3 826
+      L556 1240 C576 1349 670 1428 780.5 1428
+      C891 1428 985 1349 1005 1240 L1024 1136
+      L1043 1240 C1063 1349 1157 1428 1267.5 1428
+      C1378 1428 1472 1349 1492 1240 L1568.7 826
+      C1579 770 1542 716 1486 705.6
+      C1430 695 1376 732 1365.5 788.5
+      L1289.5 1203.5 C1285 1228 1250 1228 1245.5 1203.5
+      L1179 834 C1165 758 1101 704 1024 704 Z"/>
+    <g id="eyes" fill="#111113">
+      <circle id="eye-left" cx="955.75" cy="862.9" r="27.8"/>
+      <circle id="eye-right" cx="1092.25" cy="862.9" r="27.8"/>
+    </g>
+  </g>
+</g>
+ <text x="86" y="318" font-size="122" font-weight="700" letter-spacing="-6">Wibiw</text>
+ <text x="92" y="382" font-size="34" font-weight="600" letter-spacing="-.8">Dynamic Island untuk Windows</text>
+ <text x="92" y="433" font-size="24" fill="#465272">Windows 10 / 11   ·   64-bit   ·   v1.2.0</text>
+ <g transform="translate(767 103)">
+ <rect y="26" width="558" height="321" rx="56" filter="url(#shadow)" fill="#141343" opacity=".49"/>
+ <rect width="558" height="321" rx="54" fill="url(#card)"/>
+ <g transform="translate(34 33)" clip-path="url(#cover)">
+  <rect width="94" height="94" fill="url(#sea)"/><circle cx="57" cy="42" r="18" fill="#fff1b9"/>
+  <path d="M0 37L20 50L34 47L54 57L94 41V62H0" fill="#83487e"/>
+  <path d="M0 49L42 58L60 63L94 47V66H0" fill="#4a3973"/>
+  <path d="M43 67H70M50 72H61M40 78H58" stroke="#ffcca4" stroke-width="2"/>
+  <path d="M0 67L64 94H0M94 66L52 94H94" fill="#211f48"/>
+ </g>
+ <text x="150" y="61" font-size="19" fill="#b0b1c4">Jumat, 18 Desember</text>
+ <text x="149" y="94" font-size="29" font-weight="700" fill="white">Low Tide</text>
+ <text x="150" y="122" font-size="22" fill="#c4c2d2">Paper Boats</text>
+ <path stroke="#ffaaa7" stroke-width="6" stroke-linecap="round" d="M470 79v8m12-19v30m12-42v54m12-39v24m12-20v16"/>
+ <g fill="#d6d3e1" font-size="18"><text x="35" y="166">1:15</text><text x="479" y="166">-2:04</text></g>
+ <g stroke-linecap="round" stroke-width="7"><path d="M91 160H458" stroke="#454353"/><path d="M91 160H229" stroke="#ebe7fa"/></g>
+ <g fill="white"><use href="#skip" transform="translate(178 216) scale(-1 1)"/><use href="#skip" transform="translate(380 216)"/><rect x="265" y="197" width="10" height="38" rx="3"/><rect x="283" y="197" width="10" height="38" rx="3"/></g>
+ <g stroke="#e7e2f8" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none"><path d="M54 202H77Q82 202 82 207V220Q82 225 77 225H65L57 232V225H54Q49 225 49 220V207Q49 202 54 202ZM57 210H74M57 217H68"/><path d="M477 211H484L493 203V229L484 221H477ZM500 210Q506 216 500 222M506 204Q518 216 506 228"/></g>
+ <path d="M55 265H503" stroke="#51445f" stroke-width="7" stroke-linecap="round"/><path d="M55 265H366" stroke="#c9bfff" stroke-width="7" stroke-linecap="round"/>
+ <rect x="250" y="295" width="22" height="5" rx="2.5" fill="white"/><g fill="#877991"><circle cx="282" cy="297" r="3"/><circle cx="294" cy="297" r="3"/><circle cx="306" cy="297" r="3"/></g>
+ </g>
+</g></svg>

@@ -1,23 +1,30 @@
 <p align="center">
-  <img src="assets/social.png" alt="Wibiw - Dynamic Island untuk Windows" width="720">
+  <img src="assets/wibiw-hero.svg" alt="Wibiw v1.2.0 — Dynamic Island untuk Windows dengan ilustrasi pemutar musik" width="100%">
+</p>
+
+<p align="center">
+  <strong><a href="https://github.com/WildanWibi/Wibiw/releases/download/v1.2.0/Wibiw-v1.2.0-win64.zip">Unduh v1.2.0 untuk Windows 64-bit</a></strong> ·
+  <a href="https://github.com/WildanWibi/Wibiw/releases/latest/download/Wibiw.exe">EXE terbaru</a> ·
+  <a href="CHANGELOG.md">Riwayat versi</a>
 </p>
 
 # Wibiw
 
-Native Dynamic Island untuk Windows 10 & Windows 11 — ringan (~38 MB RAM), animasi spring halus mengikuti refresh rate monitor, dan dibuat dengan Rust tanpa WebView/Electron.
+Wibiw menghadirkan Dynamic Island di desktop Windows 10 dan 11. Kontrol musik, baca lirik, dan lihat notifikasi dari satu notch di tepi atas layar.
 
-## Download
+## Yang baru di v1.2.0
 
-Unduh rilis terbaru di halaman **[Releases](https://github.com/WildanWibi/Wibiw/releases/latest)**:
+- **Dashboard** menampilkan durasi sejak Windows menyala dan waktu aktif hari ini dalam satu kartu. Pilih **Apps** untuk melihat rincian per aplikasi.
+- **Quick Answer** mendukung Vision dan OCR, pilihan Window atau Screen, mode Fast atau Careful, serta shortcut yang bisa diubah.
+- **Settings** dilengkapi pencarian, pratinjau, dan opsi reset yang tetap menyimpan API key.
 
-- **`Wibiw-v1.0.0-win64.zip`** — paket lengkap (berisi `Wibiw.exe`, folder `sounds/`, dan panduan) untuk instalasi pertama.
-- **`Wibiw.exe`** — executable mandiri (juga dipakai otomatis oleh fitur auto-update di dalam Wibiw).
+## Cara menjalankan
 
-### Cara Menjalankan
-1. Ekstrak `Wibiw-v1.0.0-win64.zip` ke folder pilihan kamu.
-2. Jalankan `Wibiw.exe` (tidak perlu installer).
-3. Jika Windows SmartScreen muncul karena aplikasi belum memiliki sertifikat berbayar, klik **More info** → **Run anyway**.
-4. Klik ikon gear di dock bawah notch (atau klik kanan ikon tray) untuk membuka **Settings** dan mengaktifkan **Start with Windows**.
+1. Unduh ZIP di atas dan ekstrak ke folder pilihanmu.
+2. Jalankan **Wibiw.exe**. Tidak perlu installer.
+3. Buka **Settings** dari ikon Wibiw di system tray untuk mengatur **Start with Windows**.
+
+Sudah memakai Wibiw? Buka **Settings → Updates → Check now** atau lihat [rilis terbaru](https://github.com/WildanWibi/Wibiw/releases/latest).
 
 ## Fitur Utama
 
@@ -26,20 +33,21 @@ Unduh rilis terbaru di halaman **[Releases](https://github.com/WildanWibi/Wibiw/
 - **Ask Wibiw (`Ctrl + Alt + Space`)**: Asisten AI multi-turn dengan dukungan OpenAI, Gemini, dan Claude, kalkulator offline, serta konversi mata uang otomatis.
 - **Translate & Swipe (`Tab` di Ask)**: Terjemahan dua kolom dengan pergantian bahasa lewat scroll/swipe dan tombol tukar cepat `⇄`.
 - **Smart OCR Offline (`Ctrl + Alt + T`)**: Tangkap teks dari layar secara lokal memakai `Windows.Media.Ocr` tanpa mengirim gambar ke server.
-- **Quick Answer (`Ctrl + Alt + Q`)**: Scan instan jendela aktif untuk membaca soal latihan secara lokal dan menampilkan jawaban beserta alasan singkat langsung di notch.
+- **Quick Answer** — Tekan `Ctrl + Alt + Q` untuk memindai jendela atau layar. Tekan lagi setelah jawaban muncul untuk memindai ulang.
 - **Review Teks Pilihan (`Ctrl + Alt + S`)**: Tinjau teks yang dipilih sebelum dikirim ke Ask.
 - **To-Do, Kalender, Notifikasi & Status Pills**: Pengingat harian, status baterai/Bluetooth/DND/Wi-Fi, dan indikator kamera/mikrofon.
 
 ## Privasi
 
 - API key hanya disimpan lokal di **Windows Credential Manager** milik akun Windows kamu.
-- OCR berjalan 100% offline di perangkat menggunakan `Windows.Media.Ocr`; gambar tangkapan layar tidak pernah dikirim ke internet.
+- **Smart OCR** membaca teks secara lokal. Quick Answer dalam mode **OCR** mengirim teks hasil ekstraksi ke penyedia AI. Mode **Vision** mengirim gambar area jendela atau seluruh monitor aktif. Informasi pribadi yang terlihat bisa ikut terkirim.
+- Di **Settings → Ask**, biarkan **Always Enable Quick Answer** tanpa centang untuk meninjau hasil sebelum mengirim. Jika dicentang, setiap pemindaian yang kamu picu dapat langsung mengirim data ke penyedia yang dipilih.
 - Auto-update hanya mengecek rilis terbaru dari `https://github.com/WildanWibi/Wibiw/releases/latest`.
 
 ## Persyaratan
 
 - Windows 10 (64-bit) atau Windows 11 (64-bit).
-- Paket bahasa Windows OCR aktif di Windows Settings (untuk fitur Smart OCR & Quick Answer).
+- Paket bahasa Windows OCR aktif di Windows Settings (untuk Smart OCR dan mode OCR di Quick Answer).
 
 ---
 
